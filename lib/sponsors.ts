@@ -16,6 +16,8 @@
 // like the rest (captain's call, 2026-11-15).
 // DDub Tech added last (2026-11-18, Mohan: "add ddubtech.com on our sponsors page"); logo is the
 // round badge Mohan supplied, corners cut clear so it sits on a white tile like the rest.
+// Online Metals added last (2026-12-05, Mohan: "add online metals as a sponsor on the site"); logo is
+// the horizontal SVG from their sponsor brand kit (onlinemetals.com/en/brand-kit), on a white tile.
 
 export type Sponsor = { name: string; src: string; width: number; height: number; tile: "white" | "black"; url?: string }
 
@@ -38,4 +40,5 @@ export const sponsors: Sponsor[] = [
   { name: "LitterLoot", src: "/images/sponsors/litterloot.png", width: 936, height: 910, tile: "white", url: "https://www.litterloot.co/" },
   { name: "RMFG", src: "/images/sponsors/rmfg.png", width: 1337, height: 467, tile: "white", url: "https://www.rmfg.com" },
   { name: "DDub Tech", src: "/images/sponsors/ddub-tech.png", width: 452, height: 452, tile: "white", url: "https://ddubtech.com/" },
+  { name: "Online Metals", src: "/images/sponsors/online-metals.svg", width: 500, height: 80, tile: "white", url: "https://www.onlinemetals.com/" },
 ]

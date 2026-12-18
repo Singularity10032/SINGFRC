@@ -67,9 +67,9 @@ export const seasons: Season[] = [
       { name: "Alexander Wick", position: "Mech + Electrical Lead", roleKind: "mechanical" },
       { name: "Shreyansh Panigrahi", position: "Programming Lead", roleKind: "programming" },
       { name: "Sahejdeep Singh", position: "Programming Lead", roleKind: "programming" },
+      { name: "Shaurya Singh", position: "Senior Business Lead", roleKind: "business" },
       { name: "Avin Agrawal", position: "Business Lead", roleKind: "business" },
       { name: "Ishaan Thakur", position: "Business Lead", roleKind: "business" },
-      { name: "Shaurya Singh", position: "Senior Business Lead", roleKind: "business" },
     ],
     members: [
       { name: "Shriya Jegannathan", year: "Senior" },
@@ -141,6 +141,13 @@ export const seasons: Season[] = [
     label: "24'-25' Season",
     title: "2024-2025 Team",
     leadership: [
+      // Tanush added as Overall Captain (Mohan, 2026-11-26); moved up from the members list.
+      {
+        name: "Tanush Saxena",
+        position: "Overall Captain",
+        roleKind: "mechanical",
+        roleKinds: ["mechanical", "programming", "business"],
+      },
       { name: "Aadhitya Senthilkumar", position: "Captain", roleKind: "mechanical" },
       { name: "Meghana Chodavarapu", position: "Captain", roleKind: "business" },
       { name: "Kaushal Prasath", position: "Captain", roleKind: "mechanical" },
@@ -157,7 +164,6 @@ export const seasons: Season[] = [
     members: [
       { name: "Mayank Jain", year: "Senior" },
       { name: "Shreyas Kadari", year: "Senior" },
-      { name: "Tanush Saxena", year: "Senior" },
       { name: "Rishi Alluri", year: "Junior" },
       { name: "Kavin Dasari", year: "Junior" },
       { name: "Ahaan Girotra", year: "Junior" },

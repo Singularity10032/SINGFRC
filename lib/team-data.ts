@@ -46,7 +46,8 @@ export const seasons: Season[] = [
     // active portal member is left out on Mohan's word. Titles from the team's
     // roster doc, and Mohan's own portal edits for the two Mech + Electrical leads.
     // Grades from Mohan, 2026-11-24 (the portal has none).
-    // Programming Leads from Mohan, 2026-12-17.
+    // Programming Leads, the "Senior Programming Lead" title and the order of
+    // the leaders from Mohan, 2026-12-17.
     id: "2026-2027",
     label: "26'-27' Season",
     title: "2026-2027 Team",
@@ -63,11 +64,11 @@ export const seasons: Season[] = [
         roleKind: "mechanical",
         roleKinds: ["mechanical", "programming", "business"],
       },
+      { name: "Shaurya Singh", position: "Senior Business Lead", roleKind: "business" },
+      { name: "Shreyansh Panigrahi", position: "Senior Programming Lead", roleKind: "programming" },
       { name: "Daniel Brown", position: "Mech + Electrical Lead", roleKind: "mechanical" },
       { name: "Alexander Wick", position: "Mech + Electrical Lead", roleKind: "mechanical" },
-      { name: "Shreyansh Panigrahi", position: "Programming Lead", roleKind: "programming" },
       { name: "Sahejdeep Singh", position: "Programming Lead", roleKind: "programming" },
-      { name: "Shaurya Singh", position: "Senior Business Lead", roleKind: "business" },
       { name: "Avin Agrawal", position: "Business Lead", roleKind: "business" },
       { name: "Ishaan Thakur", position: "Business Lead", roleKind: "business" },
     ],

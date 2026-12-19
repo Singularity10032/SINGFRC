@@ -149,9 +149,15 @@ export const seasons: Season[] = [
         roleKind: "mechanical",
         roleKinds: ["mechanical", "programming", "business"],
       },
+      // Kaushal also an Overall Captain (Mohan, 2026-12-18); moved up from the Captains.
+      {
+        name: "Kaushal Prasath",
+        position: "Overall Captain",
+        roleKind: "mechanical",
+        roleKinds: ["mechanical", "programming", "business"],
+      },
       { name: "Aadhitya Senthilkumar", position: "Captain", roleKind: "mechanical" },
       { name: "Meghana Chodavarapu", position: "Captain", roleKind: "business" },
-      { name: "Kaushal Prasath", position: "Captain", roleKind: "mechanical" },
       { name: "Diya Sangal", position: "Captain", roleKind: "business" },
       { name: "Raghav Ramprasad", position: "Business Lead", roleKind: "business" },
       { name: "Sachin Rajan", position: "Business Lead", roleKind: "business" },
